@@ -1,0 +1,17 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "-5%",
+ "pad": 1.0,
+ "slides": [
+  {"id": "title", "title": "Sample System Basics", "caption": "Twelve short steps for school staff",
+   "image": "frames/f00.png",
+   "say": "This is a short walkthrough of the basics. Twelve steps, about six minutes. Names and amounts on these screens are changed."},
+  {"id": "login", "kicker": "Step 1 of 12", "title": "Log in", "caption": "Use the link from your welcome email and your work login.",
+   "shot": "shots/01_login.png", "crop": [0, 48, 1440, 716], "boxes": [[520, 300, 920, 360]],
+   "image": "frames/f01.png",
+   "say": "Start from the link in your welcome email. Sign in with your work email. If the page asks for a code, check your phone."},
+  {"id": "help", "title": "Where to go next", "caption": "The help guide, and who to ask on your team",
+   "image": "frames/f02.png",
+   "say": "That's the basics. The help guide has an article for every step you saw. Questions about your own budget go to your finance team."}
+ ]
+}

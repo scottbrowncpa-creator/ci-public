@@ -1,0 +1,25 @@
+{
+ "people": [
+  "FIRST LAST",
+  "SECOND PERSON"
+ ],
+ "vendors": [
+  "VENDOR NAME",
+  "SECOND VENDOR"
+ ],
+ "places": [
+  [
+   "YOUR SCHOOL FULL NAME",
+   "Sample School"
+  ],
+  [
+   "YOUR SCHOOL SHORT NAME",
+   "Sample"
+  ],
+  [
+   "yourschool.org",
+   "example.org"
+  ]
+ ],
+ "factor": 0.7
+}
